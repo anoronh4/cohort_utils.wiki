@@ -1,0 +1,1 @@
+Refer to cBioPortal's [file formats](https://docs.cbioportal.org/file-formats/) descriptions for minimal requirements
